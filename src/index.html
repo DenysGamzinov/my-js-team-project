@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Preconnect для Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Preload критичных ресурсов -->
+  <link rel="preload" href="/img/hero/hero-mob-1x.avif" as="image" media="(max-width: 767px)">
+  <link rel="preload" href="/img/hero/hero-tab-1x.avif" as="image" media="(min-width: 768px) and (max-width: 1439px)">
+  <link rel="preload" href="/img/hero/hero-desc-1x.avif" as="image" media="(min-width: 1440px)">
+
+  <!-- Preload критичного CSS -->
+  <link rel="preload" href="./css/styles.css" as="style">
+
+  <title>Меблерія</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+
+<body>
+  <header>
+    <load src="./partials/1-navbar.html" />
+  </header>
+
+  <main>
+    <load src="./partials/2-hero.html" />
+    <load src="./partials/3-product.html" />
+    <load src="./partials/4-about-us.html" />
+    <load src="./partials/popular-products.html" />
+    <load src="./partials/5-faq.html" />
+    <load src="./partials/6-reviews.html" />
+  </main>
+
+  <footer>
+    <load src="./partials/7-footer.html" />
+  </footer>
+
+  <load src="./partials/modal.html" />
+  <load src="./partials/order.html" />
+
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>
